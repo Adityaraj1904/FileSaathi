@@ -1,0 +1,6 @@
+{
+  "name": "FileSaathi",
+  "description": "Every File. Every Task. One Place. Free, privacy-first online tools for PDFs, images, student utilities, job application forms, file conversions, and optional AI document assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
